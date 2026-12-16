@@ -1,0 +1,10 @@
+Hola, equipo de {empresa}:
+
+Me interesa el puesto de {puesto}. Soy desarrollador backend con Java y Spring Boot.
+
+[Describe aquí tu proyecto más reciente y añade el enlace.]
+
+[Escribe aquí una o dos frases sobre por qué esta empresa.]
+
+Un saludo,
+[Tu nombre]

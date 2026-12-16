@@ -1,0 +1,10 @@
+Hello {empresa} team,
+
+I'm interested in the {puesto} position. I'm a backend developer working with Java and Spring Boot.
+
+[Describe your latest project here and add the link.]
+
+[Write one or two sentences about why this company.]
+
+Best regards,
+[Your name]

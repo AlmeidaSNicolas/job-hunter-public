@@ -1,0 +1,8 @@
+data/
+cv/
+target/
+*.local.md
+.env
+perfis.md
+.idea/
+.DS_Store
